@@ -1,0 +1,7 @@
+# Google OAuth 憑證與授權 token — 絕對不要 commit
+oauth_client.json
+token.json
+
+# Python
+__pycache__/
+*.pyc
